@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.controls {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+canvas {
+  position: absolute;
+}
+
+svg {
+  position: absolute;
+  display: none;
+}
+body{
+    background:black;
+}
+
+#heartText{
+    position:absolute;
+    top:50%;
+    left:85%;
+    transform:translate(-50%,-50%);
+    font-size:40px;
+    font-weight:bold;
+    color:white;
+    z-index:10;
+    opacity:1;
+}
